@@ -10,6 +10,9 @@
 body {
 
 }
+html{
+    scroll-behavior: smooth;
+}
 
 .nav-bar {
     width: 100%;
